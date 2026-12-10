@@ -1,0 +1,5 @@
+# Core dependency (the only package the project itself needs to run)
+semantic-kernel==1.47.0
+
+# Needed only to run the automated tests
+pytest>=8.0

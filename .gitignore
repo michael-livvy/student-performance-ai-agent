@@ -1,0 +1,35 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Test and notebook caches
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Secrets (this project does not need any, but never commit them)
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# Temporary outputs: generated files in outputs/ stay local, only its README.md is tracked
+outputs/*
+!outputs/README.md
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
